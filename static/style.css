@@ -1,0 +1,95 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap');
+
+body {
+    font-family: 'Outfit', sans-serif !important;
+    background: radial-gradient(circle at center top, #0f172a 0%, #020617 100%) !important;
+    color: #f8fafc !important;
+}
+
+/* Glassmorphism Cards */
+.card, .section {
+    background: rgba(30, 41, 59, 0.45) !important;
+    backdrop-filter: blur(20px) !important;
+    border: 1px solid rgba(255, 255, 255, 0.08) !important;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5) !important;
+}
+
+/* Typography Enhancements */
+h1 {
+    background: linear-gradient(135deg, #ffffff 0%, #94a3b8 100%) !important;
+    -webkit-background-clip: text !important;
+    -webkit-text-fill-color: transparent !important;
+    letter-spacing: -1px !important;
+}
+.app-subtitle { color: #a855f7 !important; }
+
+/* Vibrant Gradient Primary Buttons */
+.btn-primary {
+    background: linear-gradient(135deg, #8b5cf6 0%, #3b82f6 100%) !important;
+    border: 1px solid rgba(255, 255, 255, 0.1) !important;
+    box-shadow: 0 4px 15px rgba(139, 92, 246, 0.3) !important;
+    color: #ffffff !important;
+    text-shadow: none !important;
+}
+.btn-primary:hover {
+    box-shadow: 0 6px 20px rgba(139, 92, 246, 0.5) !important;
+    transform: translateY(-2px) !important;
+}
+.btn-primary::after { display: none !important; }
+
+/* Subtle Glass Secondary Buttons/Links */
+.btn-secondary, a.back {
+    background: rgba(255, 255, 255, 0.05) !important;
+    backdrop-filter: blur(10px) !important;
+    border: 1px solid rgba(255, 255, 255, 0.08) !important;
+    color: #f8fafc !important;
+}
+.btn-secondary:hover, a.back:hover {
+    background: rgba(255, 255, 255, 0.1) !important;
+    border: 1px solid rgba(255, 255, 255, 0.15) !important;
+}
+
+/* Inputs and Textareas */
+input[type="text"], textarea, .search-bar input, .lang-select select {
+    background: rgba(15, 23, 42, 0.6) !important;
+    border: 1px solid rgba(255, 255, 255, 0.1) !important;
+    color: #f8fafc !important;
+    backdrop-filter: blur(5px) !important;
+}
+input[type="text"]:focus, textarea:focus, .search-bar input:focus, .lang-select select:focus {
+    border-color: #8b5cf6 !important;
+    box-shadow: 0 0 10px rgba(139, 92, 246, 0.2) !important;
+    outline: none !important;
+}
+
+/* Badges, Indicators and Counts */
+.badge {
+    background: rgba(139, 92, 246, 0.15) !important;
+    border: 1px solid rgba(139, 92, 246, 0.3) !important;
+    color: #c4b5fd !important;
+}
+.badge::before { background: #c4b5fd !important; }
+.count { 
+    background: rgba(139, 92, 246, 0.15) !important;
+    border: 1px solid rgba(139, 92, 246, 0.25) !important;
+    color: #c4b5fd !important;
+}
+
+/* Progress Bars */
+.progress-bar, .search-progress-bar {
+    background: linear-gradient(90deg, #a855f7, #3b82f6) !important;
+}
+
+/* Custom elements for cv_results */
+.tag-skill { background: rgba(139,92,246,0.1) !important; color: #d8b4fe !important; border-color: rgba(139,92,246,0.2) !important; }
+.tag-keyword { background: rgba(59,130,246,0.1) !important; color: #93c5fd !important; border-color: rgba(59,130,246,0.2) !important; }
+.tag-title { background: rgba(16,185,129,0.1) !important; color: #6ee7b7 !important; border-color: rgba(16,185,129,0.2) !important; }
+
+/* Upload Zone */
+.upload-zone { border-color: rgba(255, 255, 255, 0.1) !important; background: rgba(0, 0, 0, 0.2) !important; }
+.upload-zone:hover { border-color: #8b5cf6 !important; background: rgba(139, 92, 246, 0.05) !important; }
+
+/* Job Cards specific overrides */
+.job-card { background: rgba(30, 41, 59, 0.3) !important; border-color: rgba(255, 255, 255, 0.05) !important; }
+.job-card:hover { border-color: rgba(139, 92, 246, 0.3) !important; box-shadow: 0 4px 15px rgba(0,0,0,0.3) !important; }
+.job-company { color: #a855f7 !important; }
